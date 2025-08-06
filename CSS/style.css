@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #edf7f1;
+  color: #2e3c3c;
+}
+
+.nav-bar {
+  background-color: #ede8dc;
+  border: 1px solid rgba(150, 100, 50, 0.2);
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  height: 80px;
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-bar .nav-left img {
+  height: 80px;
+  padding-left: 20px;
+}
+
+.nav-bar .nav-right {
+  height: auto;
+  width: auto;
+  margin-right: 4%;
+}
+
+.nav-right .catalog-btn {
+  padding: 10px 20px 10px 20px;
+  border: none;
+  background-color: #F4D35E;
+  border-radius: 10px;
+  color: #2F2F2F;
+  border: 1px solid #E0C35C;
+}
+
+.catalog-btn:hover {
+  background-color: #FFE066;
+  cursor: pointer;
+}
+
+/*========== input form =================*/
+.main-area {
+  width: 70%;
+  margin: 0 auto;
+  height: 600px;
+}
+
+.main-area form {
+  height: 842px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fffef9;
+  border: 1px solid rgba(150, 100, 50, 0.2);
+  border-top: none;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+form .input-area {
+  width: 100%;
+  height: auto;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+form .input-area input {
+  width: 90%;
+  margin: auto;
+  padding: 15px 10px;
+  border-radius: 14px;
+  border: 1px solid #c3d6cd;
+  outline: none;
+  background-color: #f7fbf9;
+  color: #3e4d4b;
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+}
+
+form .font-choices {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+}
+
+.font-choices select {
+  margin-right: 60px;
+  padding: 10px 20px;
+  background-color: #fffce8;
+  border: 1px solid rgba(150, 100, 50, 0.2);
+  border-radius: 10px;
+  color: #4e4638;
+}
+
+.font-choices select option {
+  background-color: #fffef9;
+}
+
+#journal-text {
+  max-height: 500px;
+  min-width: 90%;
+  margin: 0 auto;
+  padding-top: 0px;
+  padding: 10px;
+  background-color: #fffce8;
+  font-family: 'Caveat', cursive;
+  font-size: 32px;
+  line-height: 1.5;
+  outline: none;
+  resize: none;
+  overflow-y: auto;
+  border-radius: 20px;
+  border: 1px solid #e1dcbf;
+
+}
+
+.buttons-div {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.clear-btn {
+  background-color: #FFB5A7;
+  color: #2F2F2F;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.clear-btn:hover {
+  filter: brightness(0.95);
+  background-color: #FFA69E;
+  cursor: pointer;
+}
+
+.save-btn {
+  background-color: #B5EAD7;
+  color: #2F2F2F;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.save-btn:hover {
+  filter: brightness(0.95);
+  background-color: #A4DAC4;
+  cursor: pointer;
+}
+
+
+/*=================================================Catalog Page===============================================================*/
+
+
+.cat-nav-bar {
+  height: 70px;
+  width: 70%;
+  margin: auto;
+  margin-bottom: 0px;
+  background-color: #f4f9f6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: #d6e4de;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+.cat-nav-bar .cat-nav-logo img {
+  margin-left: 20px;
+  height: 70px;
+}
+
+.cat-home-btn button {
+  margin-right: 20px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  color: #3e4d4b;
+  font-weight: 500;
+  background-color: #e3f3eb;
+  transition: 0.3s ease-in-out;
+  border: 1px solid #c3d6cd;
+}
+
+.cat-home-btn button:hover {
+  background-color: #cde6d8;
+  cursor: pointer;
+}
+
+.cat-header {
+  height: 70px;
+  width: 70%;
+  margin: 0px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E2EAD5;
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.cat-header h1 {
+  color: #5A5A5A;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+
+main {
+  width: 70%;
+  margin: 0px auto;
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 100px 0px;
+  background: transparent;
+  position: relative;
+}
+
+main .card {
+  height: 320px;
+  width: 350px;
+  padding: 10px;
+  padding-top: 25px;
+  border-radius: 10px;
+  line-height: 1.5;
+  background-color: #f9fdfb;
+  border: 1px solid #c8d5b9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  color: #3f554d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.delete-all-btn {
+  position: absolute;
+  top: -10px;
+  right: 0;
+  padding: 12px 25px;
+  border: none;
+  background-color: #FADBD8;
+  border-radius: 10px;
+  color: #C0392B;
+}
+
+.delete-all-btn:hover {
+  background-color: #F5B7B1;
+  cursor: pointer;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 8px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  z-index: 1;
+  font-weight: 800;
+}
+
+.delete-btn:hover {
+  color: #d94141;
+}
+
+
+.card:nth-child(3n + 1) {
+  background-color: #F8F3EC;
+  /* Oat Milk */
+  transform: rotate(-10deg);
+}
+
+.card:nth-child(3n+1) .footer {
+  background-color: #e5efe3;
+}
+
+.card:nth-child(3n + 2) {
+  background-color: #F7E3D7;
+  /* Peach Dust */
+  transform: rotate(10deg);
+}
+
+.card:nth-child(3n+2) .footer {
+  background-color: #eab49a;
+}
+
+
+.card:nth-child(3n) {
+  background-color: #E8EFE3;
+  /* Sage Whisper */
+  transform: rotate(-10deg);
+}
+
+.card:nth-child(3n) .footer {
+  background-color: #c1debb
+}
+
+main .card:hover {
+  transform: scale(1.02) rotate(0deg);
+  border-color: #a3b18a;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+main .card p {
+  font-family: 'Caveat', cursive;
+  font-size: 30px;
+  line-height: 1;
+  text-align: left;
+  overflow-y: scroll;
+}
+
+main .card .footer {
+  width: 100%;
+  border-radius: 8px;
+  background-color: #f8f4ec;
+}
+
+.card .footer h2 {
+  font-size: 20px;
+  font-weight: 500;
+  padding-left: 5px;
+  padding-top: 5px;
+}
+
+.card .footer p {
+  font-size: 10px;
+  font-weight: 600;
+  text-align: right;
+  padding-right: 5px;
+  padding-bottom: 5px;
+}
+
+
+
+/* =================== making it responsive =========================*/
+
+@media (max-width: 480px) {
+  .nav-bar {
+    width: 100%;
+    height: 60px;
+  }
+
+  .nav-bar .nav-left img {
+    height: 50px;
+  }
+
+  .nav-bar .nav-right button {
+    padding: 6px 20px;
+    margin-right: 10px;
+    font-weight: 600;
+  }
+
+  .main-area {
+    width: 100%;
+  }
+
+  .main-area form .font-choices select {
+    margin-right: 35px;
+    padding: 8px 10px;
+  }
+
+  .main-area form .input-area {
+    width: 90%;
+  }
+
+  form .input-area input {
+    padding: 10px;
+  }
+
+  form .input-area textarea {
+    height: 350px;
+  }
+
+  /*=====================================++Catalog ++ =====================================*/
+
+  .cat-nav-bar {
+    width: 100%;
+    height: 60px;
+  }
+
+  .cat-nav-bar .cat-nav-logo img {
+    height: 50px;
+  }
+
+  .cat-nav-bar .cat-home-btn button {
+    padding: 6px 20px;
+  }
+
+  .cat-header {
+    width: 100%;
+    height: 60px;
+  }
+
+  .cat-header h1 {
+    font-size: 30px;
+  }
+
+
+  main {
+    width: 100%;
+  }
+
+  main .card {
+    height: 280px;
+    width: 300px;
+    padding: 10px;
+    padding-top: 25px;
+    line-height: 1;
+  }
+
+  .delete-all-btn {
+    position: absolute;
+    top: 0px;
+    right: 20px;
+    padding: 10px 20px;
+  }
+
+  .delete-btn {
+    position: absolute;
+    top: 4px;
+    right: 20px;
+  }
+
+  .card .footer h2 {
+    font-size: 14px;
+  }
+}
+
+
+/* ================================================tablet responsive===================================*/
+
+@media (max-width: 1024px) {
+  .nav-bar {
+    width: 100%;
+    height: 70px;
+  }
+
+  .nav-bar .nav-left img {
+    margin-left: 40px;
+    height: 70px;
+  }
+
+  .nav-bar .nav-right button {
+    padding: 10px 25px;
+    margin-right: 40px;
+    font-weight: 600;
+  }
+
+  .main-area {
+    width: 100%;
+  }
+
+  .main-area form .font-choices select {
+    margin-right: 8%;
+    padding: 10px 16px;
+  }
+
+  .main-area form .input-area {
+    width: 90%;
+  }
+
+  form .input-area input {
+    padding: 10px;
+  }
+
+  form .input-area textarea {
+    height: 350px;
+  }
+
+  /*=====================================++Catalog ++ =====================================*/
+
+  .cat-nav-bar {
+    width: 100%;
+    height: 70px;
+  }
+
+  .cat-nav-bar .cat-nav-logo img {
+    margin-left: 40px;
+    height: 70px;
+  }
+
+  .cat-nav-bar .cat-home-btn button {
+    padding: 10px 25px;
+    margin-right: 50px;
+  }
+
+  .cat-header {
+    width: 100%;
+    height: 60px;
+  }
+
+  .cat-header h1 {
+    font-size: 30px;
+  }
+
+
+  main {
+    width: 100%;
+  }
+
+  main .card {
+    height: 280px;
+    width: 300px;
+    padding: 10px;
+    padding-top: 25px;
+    line-height: 1;
+  }
+
+  .delete-all-btn {
+    position: absolute;
+    top: 0px;
+    right: 20px;
+    padding: 10px 20px;
+  }
+
+  .delete-btn {
+    position: absolute;
+    top: 4px;
+    right: 20px;
+  }
+
+  .card .footer h2 {
+    font-size: 14px;
+  }
+
+}
